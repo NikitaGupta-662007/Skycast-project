@@ -1,0 +1,158 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #dbeafe, #e0f2fe, #f0f9ff);
+}
+
+.container {
+    background: #ffffff;
+    width: 380px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #24c072;
+    font-size: 32px;
+}
+
+.subtitle {
+    color: #852a2a;
+    margin: 10px 0 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    width: 70%;
+    padding: 12px;
+    border: 1px solid #c53e3e;
+    border-radius: 8px;
+    outline: none;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    background: #488265;
+    color: rgb(255, 252, 252);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d87957;
+}
+
+.weather-box {
+    margin: 30px 0;
+    
+}
+
+.weather-box h2 {
+    color: #5d8b74;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 15px;
+    
+}
+
+.weather-box h1 {
+    font-size: 50px;
+    
+}
+
+
+#feelsLike,
+#date {
+    color: #666;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+button {
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 13px 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+}
+
+input:focus {
+    outline: 2px solid #8da995;
+}
+
+.details {
+    display: flex;
+    gap: 15px;
+}
+
+.detail-card {
+    background: #e8eee6;
+    padding: 18px 10px;
+    border-radius: 12px;
+    width: 50%;
+}
+
+.detail-card h3 {
+    font-size: 13px;
+    color: #344e41;
+}
+
+.detail-card p {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #168BCE;
+}
+
+#temperature {
+    font-size: 65px;
+    font-weight: 800;
+    color: #168BCE;
+    margin: 15px 0;
+}
+
+input {
+    border: 1.5px solid #B8D9EF;
+    border-radius: 15px;
+    padding: 14px;
+    background: #F8FCFF;
+}
+
+input:focus {
+    outline: none;
+    border-color: #168BCE;
+    box-shadow: 0 0 8px rgba(22, 139, 206, 0.2);
+}
